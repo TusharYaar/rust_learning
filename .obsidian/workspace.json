@@ -4,22 +4,6 @@
     "type": "split",
     "children": [
       {
-        "id": "b03e2dd1d603f656",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "5a631b4e842269d5",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
-            }
-          }
-        ]
-      },
-      {
         "id": "3168f6d007536ec5",
         "type": "tabs",
         "children": [
@@ -27,10 +11,14 @@
             "id": "1295c60c9b101556",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Rust Learning Index.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Rust Learning Index"
             }
           }
         ]
@@ -106,6 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Rust Learning Index.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for Rust Learning Index"
             }
           },
           {
@@ -124,11 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Rust Learning Index.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links"
+              "title": "Outgoing links from Rust Learning Index"
             }
           },
           {
@@ -166,16 +156,27 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Welcome.md",
+                "file": "Rust Learning Index.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Welcome"
+              "title": "Outline of Rust Learning Index"
+            }
+          },
+          {
+            "id": "8691f9ece2c364c3",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -190,11 +191,35 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e59ceb9a29db8021",
+  "active": "1295c60c9b101556",
   "lastOpenFiles": [
-    "Welcome.md"
+    "Lesson 01 - What Rust Is.md",
+    "Rust Learning Index.md",
+    "Welcome.md",
+    "Lesson 22 - Generics.md",
+    "Lesson 21 - Trait Bounds.md",
+    "Lesson 20 - Traits.md",
+    "Lesson 19 - Unwrap and Expect.md",
+    "Lesson 18 - Question Mark Operator.md",
+    "Lesson 17 - Result.md",
+    "Lesson 16 - Option.md",
+    "Lesson 15 - Match.md",
+    "Lesson 14 - Enums.md",
+    "Lesson 13 - Associated Functions.md",
+    "Lesson 12 - Impl and Methods.md",
+    "Lesson 11 - Structs.md",
+    "Lesson 10 - Ownership With Vectors.md",
+    "Lesson 09 - Vectors.md",
+    "Lesson 08 - Loops.md",
+    "Lesson 07 - If Expressions.md",
+    "Lesson 06 - Mutable References.md",
+    "Lesson 05 - Borrowing With Functions.md",
+    "Lesson 04 - Functions.md",
+    "Lesson 03 - Types.md",
+    "Lesson 02 - Variables.md"
   ]
 }
